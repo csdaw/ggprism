@@ -10,7 +10,8 @@ guide_prism_offset(
   angle = NULL,
   n.dodge = 1,
   order = 0,
-  position = waiver()
+  position = waiver(),
+  theme = NULL
 )
 }
 \arguments{
@@ -42,9 +43,13 @@ the order is determined by a secret algorithm.}
 
 \item{position}{Where this guide should be drawn: one of top, bottom,
 left, or right.}
+
+\item{theme}{A \code{\link[ggplot2:theme]{theme()}} object to style the guide individually or
+differently from the plot's theme settings. The \code{theme} argument in the
+guide overrides, and is combined with, the plot's theme.}
 }
 \value{
-Returns a \emph{prism_offset} guide class object.
+Returns a \emph{GuidePrismOffset} ggproto object.
 }
 \description{
 This guide draws the axis only as wide as the outermost tick marks,

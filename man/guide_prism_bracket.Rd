@@ -12,7 +12,8 @@ guide_prism_bracket(
   order = 0,
   position = waiver(),
   width = NULL,
-  outside = TRUE
+  outside = TRUE,
+  theme = NULL
 )
 }
 \arguments{
@@ -51,9 +52,13 @@ values between 0 and 1.}
 \item{outside}{\code{logical}. Default is \code{TRUE} and brackets point
 outwards. If \code{FALSE} the bracket crossbar is moved so the ticks appear
 to point inwards towards the plotting area.}
+
+\item{theme}{A \code{\link[ggplot2:theme]{theme()}} object to style the guide individually or
+differently from the plot's theme settings. The \code{theme} argument in the
+guide overrides, and is combined with, the plot's theme.}
 }
 \value{
-Returns a \emph{prism_bracket} guide class object.
+Returns a \emph{GuidePrismBracket} ggproto object.
 }
 \description{
 This guide turns the axis into brackets drawn around each axis label.
